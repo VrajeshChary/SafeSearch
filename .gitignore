@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.env
+.streamlit/secrets.toml
+*.csv
+!samples/*.csv
+!evidence/*.csv
+dist/
+.coverage*
+htmlcov/
+.hypothesis/
+.mypy_cache/
+*.log
+!evidence/*/*.csv

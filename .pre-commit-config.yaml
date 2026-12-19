@@ -1,0 +1,8 @@
+repos:
+  - repo: local
+    hooks:
+      - id: checks
+        name: Format, lint, validate configuration and scan for secrets
+        entry: python scripts/manage.py quick
+        language: system
+        pass_filenames: false

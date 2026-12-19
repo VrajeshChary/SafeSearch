@@ -1,0 +1,7 @@
+**
+!app.py
+!requirements.txt
+!VERSION
+!core/engine.py
+!samples/students.csv
+!.streamlit/config.toml

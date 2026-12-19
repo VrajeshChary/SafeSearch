@@ -1,0 +1,14 @@
+PASS comma_in_quotes.csv: 1 rows
+PASS empty.csv: 2 rows
+PASS empty_crlf.csv: 2 rows
+PASS escaped_quotes.csv: 2 rows
+PASS json.csv: 1 rows
+NOTE coordinate fixture: upstream phone oracle differs; checked literal round trip
+PASS location_coordinates.csv: 1 rows
+PASS newlines.csv: 3 rows
+PASS newlines_crlf.csv: 3 rows
+PASS quotes_and_newlines.csv: 2 rows
+PASS simple.csv: 1 rows
+PASS simple_crlf.csv: 1 rows
+PASS utf8.csv: 2 rows
+12/12 upstream fixtures passed

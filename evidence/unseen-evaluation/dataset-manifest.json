@@ -1,0 +1,218 @@
+[
+  {
+    "name": "university",
+    "sha256": "c0f56c4d935299f8cec961fa40af163311aa40bc74a7ec58c372ce1b08fdbec1",
+    "rows": 127,
+    "cells": 762,
+    "expected": 222,
+    "misses": 0,
+    "extras": 0
+  },
+  {
+    "name": "exams",
+    "sha256": "f8d9273acdf78dca824da7afd908b26be8ee3a8fa39981153101b8449e3dbd4b",
+    "rows": 127,
+    "cells": 762,
+    "expected": 224,
+    "misses": 0,
+    "extras": 0
+  },
+  {
+    "name": "HR",
+    "sha256": "be692c22bd7c51d17b67bcbf1f57eff4a8a35c9f448f9af17af8ae4d49c744a4",
+    "rows": 127,
+    "cells": 762,
+    "expected": 236,
+    "misses": 0,
+    "extras": 0
+  },
+  {
+    "name": "customers",
+    "sha256": "c2fad6105e9c265fe62dd3bbfb6c163afdd68dd5ec01115d39b131bbfbd1c21f",
+    "rows": 127,
+    "cells": 762,
+    "expected": 244,
+    "misses": 0,
+    "extras": 0
+  },
+  {
+    "name": "transactions",
+    "sha256": "d88d41a5ef9d10a24ac4bcea672cc84ae4a83239caccef105122462138878f5d",
+    "rows": 127,
+    "cells": 762,
+    "expected": 233,
+    "misses": 0,
+    "extras": 19
+  },
+  {
+    "name": "hospital",
+    "sha256": "0146dab3e5d2668fb6604cd9894a98305a981667963ef77854cf2c5e71851848",
+    "rows": 127,
+    "cells": 762,
+    "expected": 214,
+    "misses": 0,
+    "extras": 0
+  },
+  {
+    "name": "banking",
+    "sha256": "50c49b88b3608915b24e9ad119cb8b6d3044d0927556c13ecafb5f0de5829d74",
+    "rows": 127,
+    "cells": 762,
+    "expected": 253,
+    "misses": 0,
+    "extras": 19
+  },
+  {
+    "name": "directory",
+    "sha256": "8ed8035c683f6433a9f81e88153bdefe942e078e308403afbac109414cc3a398",
+    "rows": 127,
+    "cells": 762,
+    "expected": 639,
+    "misses": 0,
+    "extras": 0
+  },
+  {
+    "name": "notes",
+    "sha256": "a797afa7d76dfbe71b9421f56d8f87d21636deaa8c256c71e057ccd6d637b781",
+    "rows": 127,
+    "cells": 762,
+    "expected": 593,
+    "misses": 0,
+    "extras": 0
+  },
+  {
+    "name": "unexpected",
+    "sha256": "af43a28c815dda930c69c3e882c917b36f07ede73c17038e4f901c76da64dea6",
+    "rows": 127,
+    "cells": 762,
+    "expected": 236,
+    "misses": 0,
+    "extras": 0
+  },
+  {
+    "name": "conflicting",
+    "sha256": "8daf7819fcde20f07b58f5b6d7bd334610a9223b6b124cc394f4c6399474b151",
+    "rows": 127,
+    "cells": 762,
+    "expected": 223,
+    "misses": 0,
+    "extras": 19
+  },
+  {
+    "name": "clean",
+    "sha256": "b0a07fdc9b801e23d729718467a7307191dd605cbd6f54242aca34591ea5b2a4",
+    "rows": 127,
+    "cells": 762,
+    "expected": 0,
+    "misses": 0,
+    "extras": 0
+  },
+  {
+    "name": "numbers",
+    "sha256": "860b5c68542e55e4e5f426b693238c774d7610f728b4ed39ad066f6d74248aad",
+    "rows": 127,
+    "cells": 762,
+    "expected": 0,
+    "misses": 0,
+    "extras": 0
+  },
+  {
+    "name": "regional",
+    "sha256": "bde30b76c4c1e1433f42f952e436da67dec33d73a83d3b5d54e1ab519a62dd85",
+    "rows": 127,
+    "cells": 762,
+    "expected": 614,
+    "misses": 0,
+    "extras": 0
+  },
+  {
+    "name": "structure",
+    "sha256": "b033fcae7a3ac3a100f6f83284a6ba4421708c6afd04a972e15d3a65012340f4",
+    "rows": 127,
+    "cells": 762,
+    "expected": 611,
+    "misses": 0,
+    "extras": 0
+  },
+  {
+    "name": "masked",
+    "sha256": "f590e5ec744ae3699e8e9e5e4ab9b9eada8100f3cb66ff8584685c2d8968f6fc",
+    "rows": 127,
+    "cells": 762,
+    "expected": 43,
+    "misses": 0,
+    "extras": 127
+  },
+  {
+    "name": "large",
+    "sha256": "34072147edff00f8d2e41c1b75ea7f5586d35bed82d4137abdc499226beb8cbc",
+    "rows": 127,
+    "cells": 762,
+    "expected": 56,
+    "misses": 0,
+    "extras": 0
+  },
+  {
+    "name": "dense",
+    "sha256": "3beaba33968242060e3d237a919d99c274818d1d3a5ad0a52c76ac114673177a",
+    "rows": 127,
+    "cells": 762,
+    "expected": 889,
+    "misses": 0,
+    "extras": 0
+  },
+  {
+    "name": "sparse",
+    "sha256": "14a537cef0c3f9c580f589eae4177b175f11f8631cff85f8d2e5e25e54602025",
+    "rows": 127,
+    "cells": 762,
+    "expected": 3,
+    "misses": 0,
+    "extras": 0
+  },
+  {
+    "name": "single",
+    "sha256": "1d3f9e2bd71a92aeb423fc1b1dd1af8c5cfca88717eaf1fdddce4ef49429da7d",
+    "rows": 1,
+    "cells": 6,
+    "expected": 3,
+    "misses": 0,
+    "extras": 0
+  },
+  {
+    "name": "column",
+    "sha256": "a16102fb40ca96b4c2257ae214327d06178035c8edc4ae94d29463f84cef2df5",
+    "rows": 127,
+    "cells": 127,
+    "expected": 381,
+    "misses": 0,
+    "extras": 0
+  },
+  {
+    "name": "replacement",
+    "sha256": "a8c7799ad1d76d752bc12e1d2012c9f4d963eb01b93074e5727326b1c5835264",
+    "rows": 127,
+    "cells": 762,
+    "expected": 249,
+    "misses": 0,
+    "extras": 0
+  },
+  {
+    "name": "same_name",
+    "sha256": "03deca6d505c6723f96ee650a73eefebb0d29a9c90f823fc24900602bd457843",
+    "rows": 127,
+    "cells": 762,
+    "expected": 223,
+    "misses": 0,
+    "extras": 0
+  },
+  {
+    "name": "judges",
+    "sha256": "b05589e31466ac1c93329babf72d7fc03e14eed7687ed582aa266acd139099ae",
+    "rows": 127,
+    "cells": 762,
+    "expected": 622,
+    "misses": 0,
+    "extras": 0
+  }
+]

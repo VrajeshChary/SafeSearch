@@ -1,0 +1,16 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+[tool.coverage.run]
+branch = true
+include = ["core/*.py", "app.py"]
+[tool.coverage.report]
+show_missing = true
+[tool.ruff]
+target-version = "py313"
+[tool.mypy]
+ignore_missing_imports = true
+check_untyped_defs = true
+files = ["core"]
+[tool.bandit]
+exclude_dirs = [".venv","tests"]
+

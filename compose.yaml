@@ -1,0 +1,10 @@
+services:
+  safeshare:
+    build: .
+    ports: ["127.0.0.1:8501:8501"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    read_only: true
+    tmpfs: ["/tmp:rw,nosuid,size=128m,mode=1777"]
+    mem_limit: 1g
+    init: true

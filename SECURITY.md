@@ -1,0 +1,7 @@
+# Privacy and security
+
+Keep the interface on loopback. The browser sends the CSV to the local Streamlit Python process. The app keeps session data in memory, never writes uploads to its sample directory and does not send them to analysis services. Do not publish the server. Anyone with access to the local session, downloaded files, OS swap, browser history or process memory may see sensitive values. Reset releases application references and does not securely erase memory. Use synthetic data for diagnostics.
+
+Processing enforces strict row widths and size limits. Custom HTML is static branding and styling. Matches render as text. The header and unmatched text remain visible in output. Spreadsheet software may interpret cells starting with =, +, - or @. Import as text. No guarantee of anonymity, regulatory compliance or complete discovery is implied.
+
+The launcher uses framework defaults for XSRF and CORS and disables optional usage statistics. Application diagnostics log elapsed time at INFO and do not log filenames or cell contents. Keep server traces private. Check evidence/audit.json for the pinned package advisory snapshot and evidence/bandit.json for the Python checks. These scans cannot rule out all security issues. Run checks before releases and after dependency changes. If a privacy issue appears, stop the service, isolate affected copies and reproduce with synthetic data before sharing a report privately with the project owner.
